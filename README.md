@@ -236,5 +236,3 @@ BS Artificial Intelligence
 University of Central Punjab, Lahore
 
 [GitHub Profile](https://github.com/miksi0078)
-```
-
